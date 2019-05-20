@@ -2,7 +2,7 @@ Bienvenido a la wiki de twE100-Aparcamiento_sub_Burgos
 
 **Detalles y características**
 
-Este programa nos ayudara a gestionar ...
+Este programa nos ayudara a gestionar el correcto funcionamiento de un lavadero de coches guardando clientes y la caja realizada.
 
 **Instrucciones de uso**
 
