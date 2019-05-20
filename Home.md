@@ -12,7 +12,7 @@ Este es un programa de fácil manejo , nada mas inicializar el programa nos dar�
 
 Nos pedirá el nombre del cliente con su primer y segundo apellido, numero de teléfono y el tipo de tarifa que ha contratado. Con estos datos guardar en el archivo APELLIDOS los datos del nuevo ciente junto con los ya existentes.El programa nos asignara un numero de tarjeta con la que podremos acceder fácilmente una vez ya registrados al resto de funciones y servicios.
 
-* -Cliente existente
+* Cliente existente
 
 Introduciendo el numero de tarjeta que nos hayan proporcionado, el programa nos saludara por nuestro nombre y nos indicara el saldo del que disponemos, a continuación nos preguntara que servicio queremos contratar, nos cargara el servicio a nuestra cuenta y dará inicio al ya mencionado.
 
