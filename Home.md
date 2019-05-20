@@ -34,7 +34,9 @@ Nos permitirá salir del programa desde la pantalla principal, aun así y como s
 Los archivos de texto que acompañan a este programa son los diferentes registros del program donde este escribiura y modificara los datos con los que este funciona.
 
 1. APELLIDOS: Guarda todos los datos de los clientes existentes.
+
 2. BONOSSENCILLOS: Almacena la información  de los lavados que se han realizado a los no clientes del lavadero almacenando la hora a al que se han realizado, el tipo de lavado y el código que se le asigno de manera aleatoria.
+
 3. PASSWORD: guarda la contraseña del administrador.
 
 **Añadidos extra**
